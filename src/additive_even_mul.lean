@@ -1,6 +1,7 @@
 import Mathlib.Tactic
 
--- objective: prove this familiar conjecture with the weakest possible assumptions
+-- objective: prove this familiar conjecture with the weakest possible assumptions:
+-- R is a (left-)distributive bimagma
 example {R : Type} [Distrib R] (m n : R): Even n -> Even (m * n) := by
   -- assume premise
   intro hn
